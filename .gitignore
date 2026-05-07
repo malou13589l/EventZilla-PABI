@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.tmp
+~$*
+
+# ML sorties locales (optionnel : retirer ces lignes si vous versionnez les métriques)
+ML/processed/*.npy
+ML/processed/*.parquet
+ML/processed/*.csv
+ML/models_artifacts/*.joblib
